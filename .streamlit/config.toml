@@ -1,0 +1,6 @@
+# Match the upload widget limit to the app limit (10MB per file). Default is 200MB.
+[server]
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false

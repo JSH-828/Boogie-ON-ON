@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+.env
+# 실제 평가 결과(유료 호출 결과·발표 자료 포함 가능)
+evaluation-results*.jsonl
+comparison-*.jsonl
+# 이 앱과 무관하며 개인정보가 들어 있는 문서가 실수로 커밋되지 않도록 제외
+*.hwpx
