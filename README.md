@@ -7,7 +7,7 @@
 
 발표 PDF와 참고 PDF/TXT를 대조하고 심사기준에 맞춰 예상 질문 3개와 답변 피드백을 제공하는 Streamlit 앱입니다. Python 3.11 이상을 사용합니다.
 
-**Boogie On & On** 팀(JSH-828, Sangmin0118, taemin040407)의 2026 AI·OSS 프로젝트 동아리 결과물입니다.
+**Boogie On & On** 팀(JSH-828, Sangmin0118, taemin040407-prog)의 2026 AI·OSS 프로젝트 동아리 결과물입니다.
 
 | 문서 | 내용 |
 |---|---|
