@@ -1,5 +1,10 @@
 # AI 심사위원
 
+[![tests](https://github.com/JSH-828/Boogie-ON-ON/actions/workflows/tests.yml/badge.svg)](https://github.com/JSH-828/Boogie-ON-ON/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.67-red)
+![AI](https://img.shields.io/badge/AI-Gemini%20%7C%20OpenAI%20%7C%20Claude-purple)
+
 발표 PDF와 참고 PDF/TXT를 대조하고 심사기준에 맞춰 예상 질문 3개와 답변 피드백을 제공하는 Streamlit 앱입니다. Python 3.11 이상을 사용합니다.
 
 **Boogie On & On** 팀(JSH-828, Sangmin0118, taemin040407)의 2026 AI·OSS 프로젝트 동아리 결과물입니다.
@@ -14,6 +19,26 @@
 | [문제 해결 기록](docs/08_문제_해결_기록.md) | 개발 중 해결한 문제 |
 | [활동 기록](docs/활동기록.md) | 날짜별 활동 |
 | [전체 문서 목록](docs/README.md) | |
+
+## 화면
+
+API 키 없이 실행되는 **샘플 데모** 화면입니다.
+
+| 자료 입력과 심사기준 | 빈틈 탐지 결과 |
+|---|---|
+| ![입력 화면](docs/images/01_입력화면.png) | ![빈틈 탐지](docs/images/02_빈틈탐지.png) |
+
+| 모의 질의응답과 피드백 |
+|---|
+| ![모의 질의응답](docs/images/03_모의질의응답.png) |
+
+## 핵심 특징
+
+- **근거가 붙은 지적:** 모든 지적에 페이지와 원문 인용을 붙이고, 인용이 실제 원문에 있는지 코드가 자동 확인합니다.
+- **심사기준 기반 질문:** 실제 대회 심사기준표의 항목·배점에 연결된 예상 질문 3개를 만듭니다.
+- **반복 연습:** 답변 점수, 개선 답변 예시, 꼬리질문, 재답변 비교까지 한 화면에서 이어집니다.
+- **AI 선택:** Gemini, OpenAI, Claude, OpenAI 호환 API 중 가진 키에 맞춰 고릅니다.
+- **검증된 동작:** 자동 테스트 74개, 합성 평가 사례 30건, GitHub Actions 자동 테스트.
 
 ## 실행
 
